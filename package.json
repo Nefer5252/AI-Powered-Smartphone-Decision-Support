@@ -1,0 +1,22 @@
+{
+  "name": "capstone-decision-support-system",
+  "version": "1.0.0",
+  "description": "AI-Powered Smartphone Decision Support System",
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "python -m uvicorn src.api_fastapi:app --reload --host 127.0.0.1 --port 8000",
+    "dev": "concurrently --kill-others \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "install:all": "npm install && npm install --prefix frontend && python -m pip install -r requirements.txt -r requirements-dev.txt",
+    "test": "python -m pytest -p no:cacheprovider",
+    "benchmark:vision": "python tools/benchmark_vision.py",
+    "check:bundle": "node tools/check_bundle_budget.mjs",
+    "check:repository": "node tools/check_repository_hygiene.mjs",
+    "verify": "npm run check:repository && npm run test && npm run test --prefix frontend && npm run lint --prefix frontend && npm run build --prefix frontend && npm run check:bundle && npm run test:e2e --prefix frontend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}

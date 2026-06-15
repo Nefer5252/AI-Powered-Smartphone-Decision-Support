@@ -1,0 +1,56 @@
+# Image datasets
+/data/
+dataset/
+images/
+raw_dataset/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated training checkpoints and exports
+checkpoints/
+
+# Local runtime output
+/.tmp-*
+outputs/
+
+# Generated reports
+*.docx
+*.pptx
+
+# Tooling
+superpowers/
+docs/superpowers/specs/
+tools/
+!tools/check_bundle_budget.mjs
+!tools/check_repository_hygiene.mjs
+!tools/benchmark_vision.py
+
+examples/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+frontend/e2e/*.spec.ts-snapshots/
+.codex-runtime/
+
+
+docs/
+
+docx/render_check/
